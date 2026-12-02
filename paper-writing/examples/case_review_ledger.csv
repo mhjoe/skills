@@ -1,0 +1,46 @@
+round,version,issue_id,root_id,severity,class,origin,status,note
+1,v0.10,R1-B1,FORMAT,major,B,new,fixed,"total ~10,140 words > 10,000 limit"
+1,v0.10,R1-B2,FORMAT,major,B,new,fixed,abstract 158 words > 150
+1,v0.10,R1-B3,FORMAT,major,B,new,fixed,"placeholders in 3.1, sample frame, declarations"
+1,v0.10,R1-B4,FORMAT,minor,B,new,fixed,no alt text / generative AI disclosure
+1,v0.10,R1-D1,PROGRAMME,major,D,new,disclosed,programme behind technical support unidentified
+1,v0.10,R1-A1,POSTHOC,major,A,new,fixed,"'pre-specified exclusion checks' contradicts actual order (decided after LCA)"
+1,v0.10,R1-C1,P3WEAK,major,C,new,fixed,P3 check weak: cohort not limited to tech-only firms -> restated as falsifiable
+1,v0.10,R1-C2,LCA3STEP,major,C,new,fixed,uncorrected 3-step LCA -> BCH
+1,v0.10,R1-F1,PVALUES,minor,F,new,fixed,extreme p-values for exploratory contrasts
+2,v0.13,R2-F1,PROGRAMME,fatal,D,repeat,disclosed,association may reflect one programme's deliverables (training-data programme)
+2,v0.13,R2-F2,ARTEFACT,fatal,C,new,fixed,near-uniform answers within class may be a survey-administration artefact -> resolved by agency reply
+2,v0.13,R2-M1,POSTHOC,major,D,repeat,disclosed,post hoc propositions; no replication (itemisation not recorded - estimated from round 3 categories)
+2,v0.13,R2-M2,CAUSAL,major,D,new,disclosed,causal identification (estimated)
+2,v0.13,R2-M3,THEORY,major,C,new,fixed,theoretical contribution thin (estimated)
+2,v0.13,R2-M4,MEASURE,major,D,new,disclosed,measurement validity of practice items (estimated)
+2,v0.13,R2-M5,CERTITEM,major,C,new,fixed,certification-support item measures support experience not certification (estimated)
+2,v0.13,R2-m1,INDUSTRY,minor,E,new,fixed,industry not controlled -> AME change <= 0.66 pp
+3,v0.14,R3-F1,PROGRAMME,fatal,C,repeat,fixed,"under 'instrument type' framing the programme confound is fatal -> v0.16 reframing"
+3,v0.14,R3-M1,POSTHOC,major,D,repeat,disclosed,post hoc propositions; replication impossible (items asked in 2024 only)
+3,v0.14,R3-M2,CAUSAL,major,D,repeat,disclosed,causal identification
+3,v0.14,R3-M3,THEORY,major,C,repeat,fixed,theoretical contribution
+3,v0.14,R3-M4,MEASURE,major,D,repeat,disclosed,measurement validity
+3,v0.14,R3-M5,CERTITEM,major,C,repeat,fixed,certification item scope
+3,v0.14,R3-m1,CENSUS,minor,A,new,fixed,'census' overstated
+3,v0.14,R3-m2,OTHERINST,minor,E,new,reserved,other instruments not interpreted
+3,v0.14,R3-m3,CONTEXT,minor,E,new,fixed,Korean context
+3,v0.14,R3-m4,POLICY,minor,F,new,fixed,policy implications wording
+3,v0.14,R3-m5,PERSCOMM,minor,B,new,fixed,personal communication documentation
+3,v0.14,R3-m6,LENGTH,minor,B,new,fixed,length near limit
+3,v0.14,R3-m7,DESIGN,minor,E,new,fixed,design details
+4,v0.16,R4-M1,PROXYLOGIC,major,C,revision,open,"class concentration is an interaction (tech x public data) but proxies were controlled as main effects only (created by v0.16 proxy paragraph)"
+4,v0.16,R4-M2,PROGRAMME,major,D,repeat,disclosed,programme hypothesis rests on an unobserved programme; alternative programmes not discussed
+4,v0.16,R4-M3,MEASURE,major,D,repeat,disclosed,practice items: weak convergent validity; answers may describe programme projects
+4,v0.16,R4-M4,POSTHOC,major,D,repeat,disclosed,post hoc propositions
+4,v0.16,R4-M5,THEORY,major,E,repeat,reserved,'conditionality pathway' not anchored in literature
+4,v0.16,R4-m1,OTHERINST,minor,E,repeat,reserved,other instruments not interpreted
+4,v0.16,R4-m2,EFFECTSIZE,minor,F,new,reserved,very large AMEs may be compositional
+4,v0.16,R4-m3,SEED,minor,A,revision,open,bootstrap seed differs between Table 2 and proxy comparison
+4,v0.16,R4-m4,CAUSALVERB,minor,C,new,open,"causal verbs in abstract/conclusion ('shape')"
+4,v0.16,R4-m5,NOTATION,minor,A,new,open,'-0.0' notation
+4,v0.16,R4-m6,CONTEXT,minor,E,repeat,reserved,Digital New Deal context
+4,v0.16,R4-m7,NONRESP,minor,E,new,reserved,non-response 35.6%
+4,v0.16,R4-m8,PARA,minor,F,new,reserved,overlong paragraph in 4.3
+4,v0.16,R4-m9,LENGTH,minor,B,repeat,reserved,length at limit
+4,v0.16,R4-m10,DECL,major,B,new,open,[AUTHOR] placeholders in declarations
