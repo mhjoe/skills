@@ -6,12 +6,14 @@ metadata:
   last_updated: "2026-11-25"
   status: active
   task_type: workflow
-  origin: "SPP 투고 원고 v0.1~v0.16(2026-11-16~25)과 선행 원고(IPMJ 투고본 v1.0~v1.4)의 실패기록에서 추출"
+  origin: "가상 저널 JEPS 투고 원고 v0.1~v0.16(2026-11-16~25)과 선행 원고(가상 저널 EPMR 투고본 v1.0~v1.4)의 실패기록에서 추출 — 저널·자료 명칭은 예시용 가상 명칭"
 ---
 
 # Paper Writing — 학술지 논문 작성 워크플로
 
-이 스킬은 **2차 자료로 실증 논문을 쓰는 연구자**를 위한 작업 절차입니다. 한 번의 실제 사례(정부지원 수단과 기업의 AI 신뢰성 실천, *Science and Public Policy* 투고 준비, 16개 버전·심사 10회)와 그 이전 원고의 실패기록(규칙 42개)에서 **주제와 무관하게 다시 쓸 수 있는 것만** 뽑았습니다. 사례의 상세는 [`references/07_case_study.md`](references/07_case_study.md)에 있습니다.
+이 스킬은 **2차 자료로 실증 논문을 쓰는 연구자**를 위한 작업 절차입니다. 한 번의 실제 사례(정부지원 수단과 기업의 AI 신뢰성 실천, 가상의 저널 *Journal of Example Policy Studies*(JEPS) 투고 준비, 16개 버전·심사 10회)와 그 이전 원고의 실패기록(규칙 42개)에서 **주제와 무관하게 다시 쓸 수 있는 것만** 뽑았습니다. 사례의 상세는 [`references/07_case_study.md`](references/07_case_study.md)에 있습니다.
+
+> **예시 안내**: 사례에 나오는 저널명(*Journal of Example Policy Studies*·JEPS, *Example Public Management Review*·EPMR)과 자료명(「가상 산업 실태조사 2024」), 사업명(「예시 데이터 지원사업」), 표본 규모는 모두 **설명을 위한 가상의 명칭·수치**입니다. 실제 저널이나 자료를 가리키지 않습니다.
 
 > 세 가지 원칙
 > 1. **논문은 발견의 일지가 아니라 논증이다.** 서술 순서는 논리(이론→기대→방법→결과)를 따르되, 시간 순서를 속이지 않는다.
