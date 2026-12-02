@@ -2,7 +2,7 @@
 name: paper-writing
 description: "2차 자료(설문 마이크로데이터 등)로 사회과학 학술지 논문을 쓰는 전 과정 — 저널·자료 점검, 이론적 논의와 분석의 정렬, 통계분석과 재검증, 그림 생성, 초고 집필, 심사위원 관점의 지적·수정 반복과 그 종료 — 을 단계별 관문(gate)으로 안내하는 워크플로 스킬. 핵심은 ① 자료를 먼저 본 경우에도 이론→기대→분석 순서로 정직하게 재구성해 쓰는 법, ② 모의 심사를 충분히 돌리되 지적을 6개 유형으로 분류하고 라운드 예산·종료 기준으로 무한 반복을 막는 법. Triggers: 논문 작성, 논문 쓰기, 학술지 투고, 투고 원고, 이론적 논의, 연구가설 도출, 통계분석 결과 서술, 심사위원 관점, 모의 심사, 심사 대응, 수정 반복, 게재 가능성, major revision, paper writing, manuscript, journal submission, reviewer simulation, revise and resubmit."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   last_updated: "2026-11-25"
   status: active
   task_type: workflow
