@@ -26,11 +26,12 @@ paper-writing/
     05_drafting.md               분량 예산, 절별 요령, 인용, 선언문, 투고 파일
     06_review_loop.md            모의 심사 루프와 종료 (핵심)
     07_case_study.md             사례 타임라인·수렴·수정 분류·교훈
-  templates/                     이론 메모, 분석 계획서, 재검증 기록, 심사 원장, 투고 점검표
+  templates/                     이론 메모, 분석 계획서, 재검증 기록, 가설–검정 원장, 심사 원장, 투고 점검표
   scripts/
     word_count.py                절별·전체·초록 단어 수
     cite_check.py                저자-연도 인용 ↔ 참고문헌 1:1
     check_numbers.py             본문 수치 ↔ 결과 파일 추적
+    p_check.py                   가설–검정 원장 → 유의 수준·부트스트랩 해상도·BH·진단 판정
     review_gate.py               심사 원장 → 수렴·반복 쟁점·종료 판정
     coef_plot.py                 계열×문항 점-구간 그림
   examples/
@@ -54,6 +55,8 @@ cp -r skills/paper-writing ~/.claude/skills/
 python paper-writing/scripts/word_count.py drafts/manuscript_v0.3.md --limit 10000
 python paper-writing/scripts/cite_check.py drafts/manuscript_v0.3.md
 python paper-writing/scripts/check_numbers.py drafts/manuscript_v0.3.md results/ --ignore-before "**Title**" --percent
+python paper-writing/scripts/p_check.py results/hypothesis_ledger.csv --md results/p_check.md
+python paper-writing/scripts/p_check.py paper-writing/templates/hypothesis_ledger.csv   # 템플릿 예시로 시험
 python paper-writing/scripts/review_gate.py review/review_ledger.csv --budget 3
 python paper-writing/scripts/review_gate.py paper-writing/examples/case_review_ledger.csv   # 사례 원장으로 시험
 ```

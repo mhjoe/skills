@@ -1,0 +1,11 @@
+hypothesis,label,role,kind,expected_sign,estimate,se,p,p_boot,B,ci_lo,ci_hi,family,posthoc
+H1,Main model (pre-specified; cluster = PSU),primary,effect,+,0.30,0.08,,,,0.14,0.46,,
+H1,Main model without controls (cluster = PSU),robustness,effect,+,0.33,0.08,,,,0.17,0.49,H1 robustness,
+H1,Staggered DiD covariate-adjusted (cluster bootstrap),robustness,effect,+,0.40,0.09,,0,9999,0.22,0.58,H1 robustness,yes
+H1,Same with B=999 (resolution example),robustness,effect,+,0.40,0.09,,0,999,0.22,0.58,H1 robustness,
+H1,Pre-trend joint Wald (unconditional),diagnostic,test,,8.10,,0.044,,,,,,
+H1,Pre-trend joint Wald (covariate-adjusted),diagnostic,test,,3.90,,0.272,,,,,,yes
+H2,Mechanism a-path,exploratory,effect,+,-0.02,0.05,,,,-0.12,0.08,exploratory,
+H2,Second mechanism a-path,exploratory,effect,+,0.03,0.04,,,,-0.05,0.11,exploratory,
+H3,Group difference 1 vs 3,secondary,contrast,,0.05,0.07,,,,-0.09,0.19,H3,
+H3,Equality of three group effects,secondary,test,,1.20,,0.549,,,,,H3,

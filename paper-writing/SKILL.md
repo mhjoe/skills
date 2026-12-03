@@ -2,7 +2,7 @@
 name: paper-writing
 description: "2차 자료(설문 마이크로데이터 등)로 사회과학 학술지 논문을 쓰는 전 과정 — 저널·자료 점검, 이론적 논의와 분석의 정렬, 통계분석과 재검증, 그림 생성, 초고 집필, 심사위원 관점의 지적·수정 반복과 그 종료 — 을 단계별 관문(gate)으로 안내하는 워크플로 스킬. 핵심은 ① 자료를 먼저 본 경우에도 이론→기대→분석 순서로 정직하게 재구성해 쓰는 법, ② 모의 심사를 충분히 돌리되 지적을 6개 유형으로 분류하고 라운드 예산·종료 기준으로 무한 반복을 막는 법. Triggers: 논문 작성, 논문 쓰기, 학술지 투고, 투고 원고, 이론적 논의, 연구가설 도출, 통계분석 결과 서술, 심사위원 관점, 모의 심사, 심사 대응, 수정 반복, 게재 가능성, major revision, paper writing, manuscript, journal submission, reviewer simulation, revise and resubmit."
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   last_updated: "2026-11-25"
   status: active
   task_type: workflow
@@ -31,7 +31,7 @@ metadata:
 | 0 | **저널·자료 점검** — 투고 후보 저널, 비교 논문 5~8편, 코드북·조사표, 측정 시점, 결측·'없음'의 의미, 표본틀·가중치, 자료 이용 조건 | 변수표(정의·시점·결측 의미), 저널 규정표(분량·초록·인용·익명·공개 요건), 비교 논문 분량표 | [01](references/01_setup_and_data.md) |
 | 1 | **이론 메모** — 질문, 메커니즘, 기대(방향), 경쟁 설명과 그 관측 함의, 그리고 **분석 연결 메모**(주 분석 사양) | 메모가 주 분석을 지정하고, 각 기대에 탐색 여부 라벨이 붙음 | [02](references/02_theory_analysis_alignment.md) · [템플릿](templates/theory_memo.md) |
 | 2 | **분석 계획서 고정** — 표본 기준, 모형, 기준범주, 다중검정 가족, 판정 규칙, 강건성 목록(위협별) | 계획서 파일 + 이후 변경은 변경 기록 | [03](references/03_statistical_analysis.md) · [템플릿](templates/analysis_plan.md) |
-| 3 | **분석과 재검증** — 스크립트→결과 파일, 독립 재계산, 경고 기록, 재검증 기록 | 재검증 기록 1건 이상, `check_numbers.py` 미추적 수치 0건(또는 사유 기재) | [03](references/03_statistical_analysis.md) · [템플릿](templates/verification_log.md) |
+| 3 | **분석과 재검증** — 스크립트→결과 파일, 독립 재계산, 경고 기록, 재검증 기록 | 재검증 기록 1건 이상, `check_numbers.py` 미추적 수치 0건(또는 사유 기재), `p_check.py`로 가설별 유의확률 판정(군집 추론·부트스트랩 해상도·진단 검정) | [03](references/03_statistical_analysis.md) · [템플릿](templates/verification_log.md) |
 | 4 | **그림** — 결과 파일에서 스크립트로 생성, 색+모양 이중 부호화, 대체 텍스트 | PNG(300dpi)+PDF, Alt text, 그림 주석에 모형 사양 | [04](references/04_figures.md) |
 | 5 | **초고** — 절별 분량 목표, 연관 언어, 공개(disclosure) 문장, 인용 1:1, 선언문 | `word_count.py`가 상한 이하, `cite_check.py` 일치 | [05](references/05_drafting.md) |
 | 6 | **모의 심사 루프** — 독립 심사 → 지적 원장(ledger) 분류 → 필수만 수정 → `review_gate.py` 판정 | 종료 기준 4개 충족 → **원고 동결** | [06](references/06_review_loop.md) · [원장 템플릿](templates/review_ledger.csv) |
@@ -76,6 +76,7 @@ python scripts/review_gate.py review_ledger.csv --budget 3
 | [`scripts/word_count.py`](scripts/word_count.py) | 시작~끝 표지 사이 절별·전체 단어 수, 초록 단어 수, 상한 여유 | v0.16: 초록 141단어(기록과 일치), 전체 9,800 |
 | [`scripts/cite_check.py`](scripts/cite_check.py) | 저자-연도 인용 ↔ 참고문헌 1:1 대조 | v0.16: 50편 완전 일치 |
 | [`scripts/check_numbers.py`](scripts/check_numbers.py) | 본문 소수 수치를 결과 파일에서 추적, 미추적 목록 출력 | v0.16: 392개 중 380개 추적, 미추적 12개는 결과 파일에 없는 기술통계·수기 CI |
+| [`scripts/p_check.py`](scripts/p_check.py) | 가설–검정 원장에서 유의 수준(p<0.001/0.01/0.05), 부트스트랩 해상도, BH, 부호 일치, 진단 기각을 판정 | 03 §3-1의 절차. 원장 템플릿: `templates/hypothesis_ledger.csv` |
 | [`scripts/review_gate.py`](scripts/review_gate.py) | 심사 원장에서 수렴·반복 쟁점·종료 판정 | 사례 원장: 4라운드(예산 초과), 반복 쟁점 동결 4건, 필수 수정 5건 |
 | [`scripts/coef_plot.py`](scripts/coef_plot.py) | 여러 계열×문항 추정치 점-구간 그림(이론 묶음 표시) | 사례 Figure 1 재현 |
 
