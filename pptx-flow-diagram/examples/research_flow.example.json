@@ -1,0 +1,109 @@
+{
+  "_note": "가상 예시입니다. 기관·사업명과 수치는 모두 지어낸 값입니다.",
+  "title": "연구 흐름도",
+  "subtitle": "청소년 데이터 탐구 캠프의 성과지표 및 운영모델 연구",
+  "lanes": {"stage": "단계", "content": "연구 내용과 방법", "output": "주요 산출"},
+  "style": {
+    "preset": "hand-annotated",
+    "fonts": {"heading": "Noto Serif CJK KR", "body": "Noto Sans CJK KR"},
+    "decor": {},
+    "wobble": 0,
+    "line_wobble": 0.6
+  },
+  "rows": [
+    {
+      "num": 1, "label": ["개념과", "범위"],
+      "content": [
+        {"type": "box", "kind": "process", "title": "선행연구 검토",
+         "lines": ["비형식 학습 · 데이터 리터러시 · 캠프형 교육의 정의"]}
+      ],
+      "output": [
+        {"type": "heading", "title": "분석 기준 설정", "lines": ["능동적 탐구와 협업,", "지속 학습"]}
+      ]
+    },
+    {
+      "num": 2, "label": ["국내외", "비교"],
+      "content": [
+        {"type": "columns", "join": "bracket", "items": [
+          {"type": "box", "kind": "process", "title": "제도·추진체계 비교", "lines": ["가 국 · 나 국 · 다 국"]},
+          {"type": "box", "kind": "process", "title": "운영사례 검토", "lines": ["사례 A · 사례 B 등"]}
+        ]}
+      ],
+      "output": [
+        {"type": "heading", "title": "운영 단계 유형화", "lines": ["체험 → 탐구 → 프로젝트 → 공유"]}
+      ]
+    },
+    {
+      "num": 3, "label": ["실증", "분석"],
+      "content": [
+        {"type": "columns", "join": "bracket", "items": [
+          [
+            {"type": "box", "kind": "process", "title": "참가자 설문",
+             "lines": ["4개 캠프 사후 1회 회고형", "응답 512명 중 498명 분석", "중학생 301 · 고등학생 197", "상관 · 회귀 · 매개분석"]},
+            {"type": "mediation", "caption": "매개분석 결과 (N=490)",
+             "x": "탐구 경험", "m": "자기효능감", "y": "지속 의향", "circle_m": true,
+             "notes": [{"text": "간접효과 0.31 (총효과의 64%)", "bold": true, "highlight": true},
+                       {"text": "직접효과 0.12 (유의하지 않음)", "bold": false}]}
+          ],
+          [
+            {"type": "box", "kind": "process", "title": "교사·참가자 인터뷰",
+             "lines": ["교사 12명(대면 9 · 서면 3)", "참가자 · 보호자 8명", "주제별 정리 · 어휘 군집", "원문 맥락 대조"]},
+            {"type": "list", "caption": "인터뷰 주요 진술",
+             "items": [["직접 만든 결과물이", "자신감의 근거"], ["자료 출처 판단의", "어려움"], ["결과 공유와", "후속 활동 요구"]]}
+          ]
+        ]},
+        {"type": "bar", "title": "통합 해석",
+         "lines": ["탐구 경험 → 자신감 → 지속 의향 경로를 함께 확인", "만족도에 더해 과정 · 후속 행동을 지표에 반영"]}
+      ],
+      "output": [
+        {"type": "stats", "cols": 2, "items": [
+          {"value": "84.1%", "label": "전반적 만족"},
+          {"value": "79.5%", "label": "자신감 향상"},
+          {"value": "90.2%", "label": "재참여 의향", "highlight": true},
+          {"value": "86.7%", "label": "후속 활동 의향", "highlight": true}
+        ]},
+        {"type": "heading", "title": "만족보다 자기효능감", "highlight": true, "underline": true,
+         "lines": ["효능감을 넣으면 만족의 계수", "0.25 → 0.06 (유의하지 않음)"]},
+        {"type": "note", "title": "다음 장과의 연결", "lines": ["설문 문항을 지표 측정의", "기준선으로 그대로 활용"]}
+      ]
+    },
+    {
+      "num": 4, "label": ["지표·모델", "개발"],
+      "content": [
+        {"type": "frame", "blocks": [
+          {"type": "pipeline", "steps": [
+            {"lines": ["후보 지표", "18개"], "kind": "output"},
+            {"lines": ["1차", "델파이"], "kind": "process"},
+            {"lines": ["14개로", "개정"], "kind": "output"},
+            {"lines": ["2차", "델파이"], "kind": "process"},
+            {"lines": ["층위·", "가중치"], "kind": "output"}
+          ], "loop": {"from": 3, "to": 1, "label": "1차 결과 회신 후 재평정", "accent": false}},
+          {"type": "caption", "lines": ["전문가 15명(교육 6 · 평가 5 · 데이터 4), 응답률 100%",
+                                       "판정 기준  CVR 0.49 · 중요도 4.0 · 합의도 0.75 이상"]},
+          {"type": "divider"},
+          {"type": "labeled", "label": "현장 활용", "lines": ["사후 1회 24문항(5~7분), 설문 불가 시 로그 대체", "저학년은 그림 척도 도구로 분리"]},
+          {"type": "stages", "id": "model", "steps": [["체험", "입문"], ["탐구", "심화"], ["공유", "정착"]],
+           "loop": {"label": "측정 결과를 다음 회차 기획에 환류", "accent": true}}
+        ]}
+      ],
+      "output": [
+        {"type": "keybox", "eyebrow": "최종 성과지표", "value": "4개 영역 14개", "stamp": "확정",
+         "lines": ["참여 3 · 경험 4 · 성과 4 · 지속 3", "가중치 20 : 25 : 35 : 20"]},
+        {"type": "heading", "title": "지표 층위", "lines": ["핵심 공통 7 · 보조 6", "중장기 추적 1"]},
+        {"type": "accentbox", "at": "model", "title": "3단계 운영모델", "lines": ["참가 이력 연계로 단계 이동 확인"]}
+      ]
+    },
+    {
+      "num": 5, "label": ["정책", "제안"],
+      "content": [
+        {"type": "box", "kind": "process", "title": "단계별 확산 로드맵",
+         "lines": ["시범 → 확산 → 제도화", "중앙 · 지역 · 학교 · 민간 역할 분담"]}
+      ],
+      "output": [
+        {"type": "heading", "title": "정책 활용 방향", "lines": ["지역 거점 연계,", "민·관 협력 운영"]}
+      ]
+    }
+  ],
+  "legend": true,
+  "footnote": "※ 가상 예시입니다. 기관·사업명과 수치는 지어낸 값입니다."
+}
