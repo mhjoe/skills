@@ -76,6 +76,7 @@
 - **설명**: 보고서·원고의 텍스트 내용을 **한 장짜리 요약 도식**(PowerPoint `.pptx` + PNG 미리보기)으로 바꾸는 스킬. 내용과 디자인을 분리한 YAML 명세로 그리므로, **테마·콘셉트·도형 요소를 사용자가 직접 지정**하고 같은 명세를 다른 디자인으로 다시 그릴 수 있다. 결과는 PowerPoint에서 그대로 편집된다.
 - **위치**: [`pptx-diagram`](./pptx-diagram) 또는 [`pptx-diagram/SKILL.md`](./pptx-diagram/SKILL.md)
 - **주요 기능**:
+  - **만들기 전 선택지 제시**(`references/prompt-options.md`): 1차로 테마(미리보기)·콘셉트·꾸밈 요소(복수 선택)·크기, 2차로 문구 수준(원문 그대로/일반화)·단순화 정도를 사용자가 고른다. 요청에 이미 적힌 항목은 묻지 않는다
   - **디자인 3층 지정**
     - 테마(색·글꼴, 6종): `research-note`·`mono-ink`·`clean-corporate`·`warm-paper`·`blueprint`·`chalkboard`
     - 콘셉트(손맛): `clean`·`hand-drawn`·`sketchy`·`marker`
