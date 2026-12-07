@@ -1,0 +1,18 @@
+name: chalkboard
+description: 칠판(짙은 녹색) 위 분필 — 굵은 marker 펜, 노랑 강조. 강의·교육 자료용
+concept: marker
+background: 2F4F3E
+fonts: {head: Noto Sans KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: F8F8F2, text: F1F1EA, text2: E0E3DA, muted: B9C2B4, line: EDEDE6, guide: A9B8A9}
+accent: {main: FF8A80, dark: FFC1BA, tint: 4A5A50}
+highlight: {color: FFF176, alpha: 35}
+note: {fill: F5E99B, shadow: 1F3529, tape: D8D3BF}
+hues:
+  chalk:  {main: EDEDE6, dark: FFFFFF}
+  yellow: {main: FFF176, dark: FFF9C4}
+  pink:   {main: F8BBD0, dark: FCE4EC}
+  blue:   {main: 90CAF9, dark: E3F2FD}
+default_hue: chalk
+box: {line_width: 1.4, shape: rect, shade: 1, pen_border: true}
+arrow_head: triangle:med

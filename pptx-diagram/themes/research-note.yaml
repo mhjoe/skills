@@ -1,0 +1,28 @@
+# 연구 보고서용 기본 테마 — '연구 흐름도'(연구설계_v0.2)에서 뽑은 팔레트
+name: research-note
+description: 흰 종이, 단계별 5색(녹·황토·적갈·남·보라), 붉은 펜·노란 형광펜. 보고서 요약 도식 기본값
+concept: hand-drawn
+background: FFFFFF
+fonts:
+  head: Noto Serif KR      # 제목·소제목·라벨 (설치돼 있지 않으면 경고)
+  body: Noto Sans KR       # 본문
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 15}
+ink:
+  title: '000000'
+  text: '111111'
+  text2: '333333'
+  muted: 5E5E5E
+  line: '333333'           # 일반 화살표·구분선
+  guide: 8C9BAB            # 점선 구분선
+accent: {main: B8352A, dark: 932A22, tint: F6E7E5}    # 붉은 펜
+highlight: {color: F4D84E, alpha: 55}                  # 형광펜
+note: {fill: FBEFB0, shadow: E2D58F, tape: E9E4D4}    # 메모 타일
+hues:
+  green:  {main: 5F8466, dark: 445F49}
+  ochre:  {main: B07F26, dark: 7F5B1B}
+  rust:   {main: B4553A, dark: 823D2A}
+  navy:   {main: 3D5B7B, dark: 2C4259}
+  purple: {main: 76587E, dark: 553F5B}
+default_hue: navy
+box: {line_width: 1.0, shape: rect, shade: 1}
+arrow_head: triangle:sm

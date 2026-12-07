@@ -1,0 +1,56 @@
+# 실제 사용 예: 보고서 한 절(P-O-E 운영모델)을 요약한 도식 — 왼쪽 구분 열 + 가로 흐름 + 순환 괄호 + 기반 띠 + 환류 줄
+page: {width: 21, height: 10.25}
+theme: research-note
+concept: hand-drawn
+seed: 7
+elements:
+  - {type: title, text: P-O-E 운영모델, subtitle: 참여–실행–확산 단계 간 연계 전략, rule_y: 2.55}
+
+  - {type: text, style: label, x: 1.2, y: 3.07, w: 2.1, text: 운영 단계}
+  - type: flow
+    id: stage
+    x: 3.4
+    y: 2.95
+    w: 16.4
+    h: 3.05
+    gap: 2.0
+    hue: c4
+    divider: true
+    align: l
+    title_align: c
+    title_size: 11.5
+    padding: 0.25
+    shades: [0, 2, 3]
+    items:
+      - {id: P, title: 참여, subtitle: 입문형, chip: 단기 저변확대형,
+         body: ['{b|진입장벽 완화 · 보편적 체험}', '{muted|짧은 체험 · 상시 운영}', '{muted|중점}  {b,c4.dark|참여 확대 · 접근성}']}
+      - {id: O, title: 실행, subtitle: 심화형, chip: 중장기 역량강화형,
+         body: ['{b|문제해결 중심 역량 형성}', '{muted|단계형 과제 · 멘토링 지원}', '{muted|중점}  {b,c4.dark|경험의 질 · 역량}']}
+      - {id: E, title: 확산, subtitle: 정착형, chip: 중장기 역량강화형 + 추적조사,
+         body: ['{b|자생적 확산 · 지속 활동}', '{muted|커뮤니티 · 후속 학습 연계}', '{muted|중점}  {b,c4.dark|지속 참여 · 전파}']}
+    links:
+      - {label: [가교 사업 연결, 이수 이력 인정], label_bold: true}
+      - {label: [결과물 공유, 멘토 전환], label_bold: true}
+  - {type: arrow, from: E.bottom, to: P.bottom, route: u, depth: 0.42, color: c4, width: 0.9,
+     label: 재참여 안내 및 추천 기반 확산  →  새로운 프로그램 참여 단계로 연결, label_color: c4, label_width: 12}
+
+  - {type: text, style: label, x: 1.2, y: 7.17, w: 2.1, text: 공통 기반}
+  - {type: box, x: 3.4, y: 7.15, w: 16.4, h: 0.8, fill: background, border: {color: guide, dash: true}, layout: side, title_width: 4.4,
+     title: 참여자 가명 ID · 활용 동의, body: 사업 간 참여 이력을 하나로 연결해 단계 이동과 장기 성과를 추적}
+
+  - {type: text, style: label, x: 1.2, y: 8.62, w: 2.1, text: 성과 환류, color: accent}
+  - type: flow
+    x: 3.4
+    y: 8.45
+    w: 16.4
+    h: 1.0
+    gap: 2.0
+    layout: center
+    fill: background
+    border: {color: accent}
+    title_color: accent
+    items:
+      - {title: 회차 운영 중, body: 운영 데이터로 즉시 조정}
+      - {title: 차회차, body: 사후 설문 결과 반영}
+      - {title: 차년도 사업 기획, body: 추적조사로 단계 구성 조정, fill: accent.tint, border: {color: accent, width: 1.2}}
+    links: [{color: accent, width: 0.9}, {color: accent, width: 0.9}]

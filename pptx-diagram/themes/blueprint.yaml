@@ -1,0 +1,18 @@
+name: blueprint
+description: 짙은 청색 바탕에 흰 선(설계도). 시스템 구조·흐름 도식, 발표 화면용
+concept: clean
+background: 1D3557
+fonts: {head: Noto Sans KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: FFFFFF, text: EAF2FA, text2: CFE0F0, muted: 9DB7D1, line: DCE8F5, guide: 7FA3C7}
+accent: {main: FFB703, dark: FFD166, tint: 3A4A5E}
+highlight: {color: FFB703, alpha: 40}
+note: {fill: 2E4A72, shadow: 142640, tape: 5C7FA8}
+hues:
+  sky:   {main: 8ECAE6, dark: E6F4FB}
+  cyan:  {main: 48CAE4, dark: D7F3FA}
+  sand:  {main: E9C46A, dark: FBEFC9}
+  coral: {main: F4A28C, dark: FDE3DA}
+default_hue: sky
+box: {line_width: 1.0, shape: rect, shade: 2}
+arrow_head: triangle:sm

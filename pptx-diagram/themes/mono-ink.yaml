@@ -1,0 +1,11 @@
+name: mono-ink
+description: 검정·회색 잉크만, 강조는 붉은 펜 하나. 흑백 인쇄·학술지 그림용
+extends: research-note
+concept: hand-drawn
+hues:
+  ink:   {main: '333333', dark: '111111'}
+  gray:  {main: 8A8A8A, dark: 4A4A4A}
+  stone: {main: 6B6B6B, dark: '2B2B2B'}
+default_hue: ink
+highlight: {color: D9D9D9, alpha: 70}
+note: {fill: F2F2F2, shadow: D0D0D0, tape: E0E0E0}

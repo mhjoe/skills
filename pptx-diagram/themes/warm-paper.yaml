@@ -1,0 +1,19 @@
+name: warm-paper
+description: 미색 종이, 갈색 잉크, 거친 펜(sketchy)과 기울어진 메모. 워크숍·기획 노트 느낌
+concept: sketchy
+background: F7F2E7
+fonts: {head: Noto Serif KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 15}
+ink: {title: 2B1D12, text: 2E2419, text2: 4A3B2C, muted: 7A6A58, line: 4A3B2C, guide: A8977F}
+accent: {main: C0392B, dark: 922B21, tint: F6E0D6}
+highlight: {color: F2C94C, alpha: 55}
+note: {fill: FCE9A6, shadow: D9C47F, tape: E6DCC6}
+hues:
+  brown: {main: 8B5E3C, dark: 5C3B22}
+  olive: {main: 7A8450, dark: 4F5733}
+  brick: {main: A8503A, dark: 723526}
+  teal:  {main: 4E7F7A, dark: 33554F}
+  plum:  {main: 7D5A7A, dark: 523A50}
+default_hue: brown
+box: {line_width: 1.0, shape: rect, shade: 1, pen_border: true}
+arrow_head: triangle:sm

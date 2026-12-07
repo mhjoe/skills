@@ -1,0 +1,19 @@
+name: clean-corporate
+description: 직선·둥근 모서리, 파랑 계열, 산세리프 한 벌. 기관 제출·발표 자료용
+concept: clean
+background: FFFFFF
+fonts: {head: Pretendard, body: Pretendard}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: 0F172A, text: 1E293B, text2: '334155', muted: 64748B, line: 475569, guide: 94A3B8}
+accent: {main: E4572E, dark: B23A1A, tint: FDECE7}
+highlight: {color: FFD84D, alpha: 50}
+note: {fill: FFF4C2, shadow: E8DCA0, tape: E5E7EB}
+hues:
+  blue:   {main: 2563EB, dark: 1E3A8A}
+  teal:   {main: 0F9D8A, dark: 0B5E54}
+  indigo: {main: 4F46E5, dark: '312E81'}
+  slate:  {main: 64748B, dark: '334155'}
+  amber:  {main: D97706, dark: '92400E'}
+default_hue: blue
+box: {line_width: 1.0, shape: round, shade: 0}
+arrow_head: triangle:sm
