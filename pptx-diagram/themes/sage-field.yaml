@@ -1,0 +1,19 @@
+name: sage-field
+description: 연한 세이지 바탕과 녹·토색 팔레트. 환경·지역·시스템 관계도용
+concept: pencil
+background: F5F8F3
+fonts: {head: Noto Serif KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 15}
+ink: {title: 203B30, text: 294238, text2: 3E5549, muted: 63766A, line: 4F6958, guide: A8B8A9}
+accent: {main: B65A3A, dark: 873E27, tint: F8EAE4}
+highlight: {color: DDCB75, alpha: 45}
+note: {fill: F0E9C9, shadow: D5CCAC, tape: D9DECC}
+hues:
+  forest: {main: 3E7658, dark: 28543D}
+  sage: {main: 7C9B73, dark: 446342}
+  clay: {main: B87552, dark: 7E4B30}
+  lake: {main: 4D8290, dark: 2F5B65}
+  moss: {main: 858547, dark: 57592D}
+default_hue: forest
+box: {line_width: 1.0, shape: round, shade: 1, pen_border: true}
+arrow_head: triangle:sm

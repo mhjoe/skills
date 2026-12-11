@@ -13,6 +13,15 @@
 | `warm-paper` | sketchy | 미색 | Noto Serif KR / Noto Sans KR | 갈색 잉크, 손그림 테두리. 워크숍 노트 |
 | `blueprint` | clean | 짙은 청색 | Noto Sans KR | 흰 선, 노랑 강조. 구조·흐름도 |
 | `chalkboard` | marker | 짙은 녹색 | Noto Sans KR | 분필 느낌 굵은 선. 강의 자료 |
+| `editorial-serif` | clean | 아이보리 | Noto Serif KR / Noto Sans KR | 버건디와 먹색의 지면형 도식. 논문·정책 브리프 |
+| `sage-field` | pencil | 연한 세이지 | Noto Serif KR / Noto Sans KR | 연필 선과 자연색. 환경·지역·시스템 관계 |
+| `pastel-workshop` | marker | 흰색 | Noto Sans KR | 파스텔 카드와 부드러운 마커. 아이디어 맵 |
+| `midnight-tech` | clean | 짙은 네이비 | Noto Sans KR | 청록·라임 신호색. 데이터·디지털 흐름 |
+| `civic-contrast` | clean | 흰색 | Noto Sans KR | 높은 명도 대비와 선명한 강조. 공공 발표 |
+
+테마는 색·글꼴·상자 기본형을, 콘셉트는 선 질감·기울기를 정한다. 모든 테마에 `clean`, `hand-drawn`, `sketchy`, `marker`, `pencil`을 별도로 지정할 수 있다. 콘셉트를 바꾸면 배경색이나 글꼴은 그대로다.
+
+선택할 때는 용도와 배경부터 좁힌다. 인쇄 중심이면 `editorial-serif`·`mono-ink`·`research-note`, 회의나 워크숍이면 `pastel-workshop`·`warm-paper`, 환경·지역이면 `sage-field`, 화면 발표면 `civic-contrast`·`midnight-tech`·`blueprint`·`chalkboard`를 우선 보여 준다. 이는 추천이며 사용자가 다른 테마를 지정하면 그대로 따른다.
 
 ## 테마 파일의 키
 

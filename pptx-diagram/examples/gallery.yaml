@@ -17,7 +17,7 @@ elements:
     hue: c1
     items:
       - {id: A, title: 상자 A, body: '기본 상자 · shade 1'}
-      - {id: B, title: 상자 B, body: '{b|굵게} · {accent|붉은 강조} · {muted|흐림}'}
+      - {id: B, title: 상자 B, body: '{b|굵게} · {accent|테마 강조} · {muted|흐림}'}
     links: [{none: true}]
   - {type: box, id: C, x: 3.4, y: 5.0, w: 9.0, h: 1.2, hue: c1, shade: 3, shadow: offset, layout: side, title_width: 2.4,
      title: 그림자 상자, body: ['shadow: offset · shade 3', '여러 상자를 merge 괄호로 모음']}
@@ -29,7 +29,7 @@ elements:
   - {type: stat, x: 13.8, y: 4.95, w: 2.8, value: 82.8%, label: 큰 수치(stat), highlight: true}
   - {type: stat, x: 16.8, y: 4.95, w: 2.8, value: 91.4%, label: 형광펜 없는 수치}
 
-  # ── 2행: 붉은 펜 동그라미 + 칩 + 여러 화살표
+  # ── 2행: 테마 강조 동그라미 + 칩 + 여러 화살표
   - {type: badge, x: 1.2, y: 7.1, text: '2', hue: c3, label: "펜과\n화살표"}
   - {type: chip, id: c1, x: 3.4, y: 8.35, w: 2.3, h: 0.6, text: 입력 요인, hue: c3}
   - {type: chip, id: c2, x: 6.75, y: 7.15, w: 2.4, h: 0.6, text: 매개 요인, hue: c3, filled: true}
@@ -66,4 +66,4 @@ elements:
       - {title: 점검, body: 'shade 2'}
       - {id: last, title: 개선, body: 'shade 3', border: {color: accent, width: 1.4}}
   - {type: arrow, from: last.bottom, to: f3-1.bottom, route: u, depth: 0.45, color: accent, width: 0.9,
-     label: 'route: u — 환류 괄호(붉은 펜)', label_color: accent, label_width: 8}
+     label: 'route: u — 환류 괄호(강조색)', label_color: accent, label_width: 8}

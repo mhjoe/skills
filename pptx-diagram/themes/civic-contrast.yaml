@@ -1,0 +1,19 @@
+name: civic-contrast
+description: 흰 바탕, 짙은 남색 글자, 선명한 파랑·주황. 접근성 중시 공공 발표용
+concept: clean
+background: FFFFFF
+fonts: {head: Noto Sans KR, body: Noto Sans KR}
+sizes: {title: 21, subtitle: 11, heading: 10, body: 8.5, small: 8, label: 9.5, stat: 17}
+ink: {title: 14213D, text: 1D2B45, text2: 34435C, muted: 5C6B80, line: 34435C, guide: 8796AB}
+accent: {main: C14E18, dark: 87350F, tint: FBEDE5}
+highlight: {color: F6D567, alpha: 40}
+note: {fill: FFF0C2, shadow: D8CDAE, tape: D9E2EB}
+hues:
+  blue: {main: 185ABC, dark: 103D81}
+  orange: {main: C14E18, dark: 87350F}
+  teal: {main: 087F77, dark: 075851}
+  purple: {main: 7153A3, dark: 4F3975}
+  slate: {main: 53657D, dark: 39485B}
+default_hue: blue
+box: {line_width: 1.3, shape: rect, shade: 0}
+arrow_head: triangle:med

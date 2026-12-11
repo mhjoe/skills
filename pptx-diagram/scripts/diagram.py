@@ -37,6 +37,8 @@ CONCEPTS = {
                    'cap': 'rnd'},
     'marker':     {'pen': 'marker', 'tilt': 2.0, 'highlight_tilt': 0.8, 'circle_wobble': 0.06, 'circle_overshoot': 30,
                    'cap': 'rnd'},
+    'pencil':     {'pen': 'pencil', 'tilt': 1.1, 'highlight_tilt': 0.4, 'circle_wobble': 0.035, 'circle_overshoot': 18,
+                   'cap': 'rnd'},
 }
 # 펜 = 선 하나의 질감. jitter(cm)=흔들림 폭, wave=굽이 주기(cm), strokes=겹쳐 긋는 횟수, width=기본 굵기(pt)
 PENS = {

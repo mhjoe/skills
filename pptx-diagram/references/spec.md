@@ -6,7 +6,7 @@
 ```yaml
 page: {width: 21, height: 10.25}   # 또는 a4-portrait | a4-landscape | a4-half | 16:9 | 4:3 | square
 theme: research-note               # 테마 이름 / 테마 파일 경로 / {extends: 이름, ...덮어쓸 값}
-concept: hand-drawn                # clean | hand-drawn | sketchy | marker (생략하면 테마 기본값)
+concept: hand-drawn                # clean | hand-drawn | sketchy | marker | pencil (생략하면 테마 기본값)
 concept_overrides: {tilt: 2.5}     # 콘셉트 값 일부만 바꾸기
 pens: {hand: {jitter: 0.02}}       # 펜 질감 일부만 바꾸기
 seed: 7                            # 손그림 흔들림의 난수 씨앗. 바꾸면 선 모양만 달라진다

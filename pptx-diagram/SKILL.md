@@ -2,7 +2,7 @@
 name: pptx-diagram
 description: >-
   보고서·원고의 텍스트 내용을 한 장짜리 요약 도식(PowerPoint .pptx + PNG 미리보기)으로 바꾼다. 디자인은
-  테마(색·글꼴), 콘셉트(clean/hand-drawn/sketchy/marker 같은 손맛), 개별 도형 요소(펜 스타일, 붉은 펜 동그라미,
+  테마(색·글꼴), 콘셉트(clean/hand-drawn/sketchy/marker/pencil 같은 선 느낌), 개별 도형 요소(펜 스타일, 붉은 펜 동그라미,
   기울어진 메모 타일, 형광펜, 물결 밑줄, 번호 배지, 묶음 괄호, 순환·환류 화살표 등)를 사용자가 직접 지정할 수 있다.
   사용 시점: "이 절 내용을 도식으로", "요약 그림/흐름도/개념도 만들어줘", "연구 흐름도처럼 손그림 느낌으로",
   "빨간 펜으로 동그라미 쳐줘", "포스트잇처럼 기울여서", "이 PPT 디자인과 통일성 있게", "테마를 칠판/설계도 느낌으로"
@@ -21,7 +21,7 @@ description: >-
 - 회귀 점검: `scripts/test_diagram.py`
 - **선택지 정의: [references/prompt-options.md](references/prompt-options.md)** (질문·선택지·미리보기·생략 조건·명세 변환표)
 - 문서: 명세 문법은 [references/spec.md](references/spec.md), 디자인 요소는 [references/elements.md](references/elements.md), 테마는 [references/themes.md](references/themes.md)
-- 견본: `examples/previews/gallery_<테마>.png`(같은 명세를 테마만 바꿔 그린 것), `examples/poe_model.yaml`(실제 보고서 절 요약 사례)
+- 견본: `examples/previews/gallery_<테마>.png`(같은 명세를 테마만 바꿔 그린 것), `examples/poe_model.yaml`(실제 보고서 절 요약 사례). 테마 선택 시 해당 PNG를 보여 준다.
 
 ## 실행
 

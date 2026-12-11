@@ -1,0 +1,19 @@
+name: midnight-tech
+description: 밤색 네이비 바탕에 청록·라임 신호색. 디지털 서비스·데이터 흐름용
+concept: clean
+background: 111827
+fonts: {head: Noto Sans KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: F8FAFC, text: F1F5F9, text2: D8E2EB, muted: ADBACB, line: C7D5E3, guide: 65758C}
+accent: {main: B7E65D, dark: D9F49F, tint: 263638}
+highlight: {color: 60DACF, alpha: 35}
+note: {fill: 294057, shadow: 0B1422, tape: 486477}
+hues:
+  cyan: {main: 59D6D1, dark: D4F7F4}
+  lime: {main: B7E65D, dark: E5F7C1}
+  blue: {main: 77A8EB, dark: DDEAFB}
+  coral: {main: E78F86, dark: FBE0DD}
+  violet: {main: B29AE8, dark: E9DFFD}
+default_hue: cyan
+box: {line_width: 1.0, shape: round, shade: 2}
+arrow_head: triangle:sm

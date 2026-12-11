@@ -1,0 +1,20 @@
+name: pastel-workshop
+description: 라벤더·복숭아·민트 카드와 부드러운 마커. 워크숍·아이디어 맵용
+concept: marker
+concept_overrides: {tilt: 0.8, highlight_tilt: 0.4}
+background: FFFDFB
+fonts: {head: Noto Sans KR, body: Noto Sans KR}
+sizes: {title: 20, subtitle: 10.5, heading: 9.5, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: 302C40, text: 3B3650, text2: 514B61, muted: 77718A, line: 746C87, guide: BDB5C9}
+accent: {main: B05289, dark: 813C67, tint: F7E7F0}
+highlight: {color: F7D877, alpha: 45}
+note: {fill: FFE9A8, shadow: E9D4A5, tape: EDE8F4}
+hues:
+  lavender: {main: 9983CB, dark: 5D468C}
+  peach: {main: E39B7D, dark: 99573F}
+  mint: {main: 76BBAA, dark: 3A776A}
+  sky: {main: 7EAFD6, dark: 426C90}
+  pink: {main: D58FAF, dark: 914F6D}
+default_hue: lavender
+box: {line_width: 1.1, shape: round, shade: 2}
+arrow_head: triangle:sm

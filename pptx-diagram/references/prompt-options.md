@@ -25,14 +25,23 @@
 
 | label | description | preview |
 |---|---|---|
-| research-note (권장) | 흰 종이, 단계별 5색, 붉은 펜·노란 형광펜. 보고서 요약 도식 | 아래 P1 |
-| mono-ink | 검정·회색만, 강조는 붉은 펜 하나. 흑백 인쇄·학술지 | 아래 P2 |
-| clean-corporate | 파랑 계열, 둥근 모서리, Pretendard. 기관 제출·발표 | 아래 P3 |
-| 어두운 바탕 | blueprint(설계도) 또는 chalkboard(칠판). 발표 화면. 기타 칸에 어느 쪽인지 적거나, 고르면 다시 물음 | 아래 P4 |
+| research-note (권장) | 흰 종이와 단계별 5색. 보고서 요약 | P1 |
+| mono-ink | 검정·회색 중심. 흑백 인쇄·학술지 | P2 |
+| editorial-serif | 아이보리 지면과 버건디. 논문·정책 브리프 | `examples/previews/gallery_editorial-serif.png` |
+| clean-corporate | 파랑 계열의 단정한 상자. 기관 발표 | P3 |
+| civic-contrast | 흰 바탕과 높은 명도 대비. 공공 발표 | `examples/previews/gallery_civic-contrast.png` |
+| sage-field | 세이지·녹색과 연필 선. 환경·지역 | `examples/previews/gallery_sage-field.png` |
+| warm-paper | 미색 종이와 갈색 스케치. 기획 노트 | `examples/previews/gallery_warm-paper.png` |
+| pastel-workshop | 파스텔 카드와 마커. 워크숍·아이디어 맵 | `examples/previews/gallery_pastel-workshop.png` |
+| blueprint | 짙은 파랑과 흰 선. 시스템 설계도 | P4 |
+| chalkboard | 짙은 녹색과 분필 선. 강의 자료 | P4 |
+| midnight-tech | 짙은 네이비와 청록·라임. 디지털·데이터 흐름 | `examples/previews/gallery_midnight-tech.png` |
 
-"기타" 칸에는 `warm-paper`(미색 종이·스케치), 다른 테마 이름, 원하는 색 조합을 적을 수 있다고 description이나 질문에 덧붙인다.
+선택 도구의 옵션 수가 제한되면 11개를 억지로 묶지 않는다. 용도에 맞는 3개를 추천 옵션으로 보여 주고, 전체 테마 이름과 미리보기 경로를 질문에 함께 적어 자유 입력으로 고르게 한다. 직접 지정한 색 조합도 허용한다. 미리보기 파일은 스킬 폴더 기준 경로다.
 
-미리보기(고정폭 상자 안에 그대로 넣는다):
+이미지를 보여 줄 수 있으면 추천 테마의 `examples/previews/gallery_<테마>.png`를 먼저 보여 준다. 이미지 표시가 어려운 환경에서는 아래 문자 미리보기를 쓴다.
+
+문자 미리보기:
 
 ```
 P1 research-note
@@ -61,18 +70,18 @@ P4 어두운 바탕
  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ```
 
-"어두운 바탕"을 골랐는데 어느 쪽인지 적지 않았으면 blueprint와 chalkboard 중 하나를 다시 묻는다.
-
 ### ② 콘셉트 — 단일 선택
 - header: `선 느낌`
 - question: `선의 느낌(콘셉트)은 어떻게 할까요?`
 
 | label | description |
 |---|---|
-| 테마 기본값 (권장) | research-note·mono-ink는 hand-drawn(살짝 흔들린 펜), clean-corporate·blueprint는 clean, chalkboard는 marker |
+| 테마 기본값 (권장) | 테마 파일의 `concept` 사용. 새 테마의 기본값도 자동 적용 |
 | clean | 자로 그은 직선, 기울기 없음 |
+| hand-drawn | 손으로 한 번 그은 가벼운 펜 선 |
 | sketchy | 두 번 그은 스케치 선, 메모 타일을 더 기울임 |
 | marker | 굵은 마커·분필 선 |
+| pencil | 가는 연필 선을 겹쳐 그린 느낌, 기울기는 작게 |
 
 ### ③ 꾸밈 요소 — 복수 선택
 - header: `꾸밈 요소`
@@ -81,8 +90,8 @@ P4 어두운 바탕
 
 | label | description |
 |---|---|
-| 붉은 펜 동그라미 | 가장 중요한 한 곳을 손으로 두름 |
-| 형광펜 | 핵심 수치나 짧은 구절 아래 반투명 노란 줄 |
+| 강조 동그라미 | 가장 중요한 한 곳을 테마의 강조색으로 두름 |
+| 형광펜 | 핵심 수치나 짧은 구절 아래 테마의 형광색 줄 |
 | 기울어진 메모 타일 | 보충 해석·덧붙이는 말을 포스트잇처럼 |
 | 물결 밑줄 | 강조 구절 하나 |
 
@@ -130,8 +139,8 @@ P4 어두운 바탕
 |---|---|
 | ① 테마 | `theme: <이름>` (색 조합을 적었으면 `theme: {extends: research-note, ...}`) |
 | ② 테마 기본값 | `concept` 생략 / 그 밖에는 `concept: <이름>` |
-| ③ 붉은 펜 동그라미 | `circle on: <핵심 id>` 1곳 |
-| ③ 형광펜 | `highlight on:` 또는 `stat highlight: true` 1~3곳 |
+| ③ 강조 동그라미 | `circle on: <핵심 id>` 1곳. 색은 테마의 `accent` |
+| ③ 형광펜 | `highlight on:` 또는 `stat highlight: true` 1~3곳. 색은 테마의 `highlight` |
 | ③ 메모 타일 | `note` 1~2장 |
 | ③ 물결 밑줄 | `underline style: wave` 1곳 |
 | ④ 요약 도식 | `page: {width: 21, height: <내용에 맞춤>}` |

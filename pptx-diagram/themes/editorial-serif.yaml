@@ -1,0 +1,19 @@
+name: editorial-serif
+description: 아이보리 지면, 먹색 활자와 버건디 강조. 논문 개념도·정책 브리프용
+concept: clean
+background: FAF8F3
+fonts: {head: Noto Serif KR, body: Noto Sans KR}
+sizes: {title: 21, subtitle: 10.5, heading: 10, body: 8, small: 7.5, label: 9, stat: 16}
+ink: {title: 211F1C, text: 302D29, text2: 4C4741, muted: 716A62, line: 6A625A, guide: B9B0A4}
+accent: {main: 9F3144, dark: 782536, tint: F6E9EB}
+highlight: {color: E9C96B, alpha: 40}
+note: {fill: F4E9D2, shadow: D8CDB9, tape: D6CABA}
+hues:
+  burgundy: {main: 9F3144, dark: 752235}
+  ochre: {main: A77528, dark: 725018}
+  pine: {main: 47705F, dark: 315344}
+  slate: {main: 5D6D79, dark: 3D4E5A}
+  plum: {main: 795875, dark: 584054}
+default_hue: burgundy
+box: {line_width: 0.9, shape: rect, shade: 0}
+arrow_head: triangle:sm
